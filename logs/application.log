@@ -1,0 +1,42 @@
+2026-05-27T21:31:18.691+07:00  INFO 26672 --- [Ex_01] [restartedMain] org.example.ex_01.Ex01Application        : Starting Ex01Application using Java 21.0.10 with PID 26672 (C:\Users\longl\Desktop\Java Web Service\Ex_01\build\classes\java\main started by longl in C:\Users\longl\Desktop\Java Web Service\Ex_01)
+2026-05-27T21:31:18.698+07:00  INFO 26672 --- [Ex_01] [restartedMain] org.example.ex_01.Ex01Application        : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T21:31:18.782+07:00  INFO 26672 --- [Ex_01] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-27T21:31:18.782+07:00  INFO 26672 --- [Ex_01] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-27T21:31:19.878+07:00  INFO 26672 --- [Ex_01] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T21:31:19.915+07:00  INFO 26672 --- [Ex_01] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 21 ms. Found 0 JPA repository interfaces.
+2026-05-27T21:31:21.388+07:00  INFO 26672 --- [Ex_01] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-27T21:31:21.408+07:00  INFO 26672 --- [Ex_01] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T21:31:21.408+07:00  INFO 26672 --- [Ex_01] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27T21:31:21.529+07:00  INFO 26672 --- [Ex_01] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2746 ms
+2026-05-27T21:31:21.969+07:00  INFO 26672 --- [Ex_01] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-27T21:31:22.078+07:00  INFO 26672 --- [Ex_01] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-27T21:31:22.960+07:00  INFO 26672 --- [Ex_01] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T21:31:23.016+07:00  INFO 26672 --- [Ex_01] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T21:31:23.487+07:00  INFO 26672 --- [Ex_01] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@9c2e38f
+2026-05-27T21:31:23.490+07:00  INFO 26672 --- [Ex_01] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T21:31:23.613+07:00  WARN 26672 --- [Ex_01] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T21:31:23.651+07:00  INFO 26672 --- [Ex_01] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/Ss11Ex01?useUnicode=true&characterEncoding=utf-8&useSSL=false&createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: Ss11Ex01/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-27T21:31:24.467+07:00  INFO 26672 --- [Ex_01] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T21:31:24.481+07:00  INFO 26672 --- [Ex_01] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T21:31:24.893+07:00  WARN 26672 --- [Ex_01] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T21:31:25.986+07:00  INFO 26672 --- [Ex_01] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T21:31:25.993+07:00  INFO 26672 --- [Ex_01] [restartedMain] org.example.ex_01.Ex01Application        : Started Ex01Application in 8.646 seconds (process running for 10.532)
+2026-05-27T21:33:53.432+07:00  INFO 26672 --- [Ex_01] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T21:33:53.432+07:00  INFO 26672 --- [Ex_01] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T21:33:53.432+07:00  INFO 26672 --- [Ex_01] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-27T21:43:33.727+07:00  INFO 26672 --- [Ex_01] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-27T21:43:34.002+07:00  INFO 26672 --- [Ex_01] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-27T21:43:34.056+07:00  INFO 26672 --- [Ex_01] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T21:43:34.064+07:00  INFO 26672 --- [Ex_01] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-27T21:43:34.111+07:00  INFO 26672 --- [Ex_01] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
